@@ -20,7 +20,7 @@ services:
 
   # Frontend
   frontend:
-    image: matteodigregorio/team-11-participium:frontend
+    image: carmelogulino/participium:frontend
     container_name: frontend
     ports:
       - "5173:5173"
@@ -29,7 +29,7 @@ services:
         condition: service_healthy
         
   backend:
-    image: matteodigregorio/team-11-participium:backend
+    image: carmelogulino/participium:backend
     container_name: backend
     ports:
       - "3000:3000"
@@ -47,7 +47,7 @@ services:
   
   # Telegram Bot
   telegram:
-    image: matteodigregorio/team-11-participium:telegram
+    image: carmelogulino/participium:telegram
     container_name: telegram
     env_file:
       - .env
