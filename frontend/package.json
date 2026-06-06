@@ -19,6 +19,7 @@
     "date-fns": "^4.1.0",
     "design-react-kit": "^5.9.0",
     "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^1.5.3",
     "passport": "^0.7.0",
     "react": "^19.1.1",
     "react-bootstrap": "^2.10.10",
